@@ -20,7 +20,7 @@ Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/se
 Homepage: https://serde.rs
 X-Cargo-Crate: serde_derive
 Rules-Requires-Root: no
-XS-Pexip-Upstream: http://ftp.debian.org/debian/ bookworm
+XS-Pexip-Upstream: http://ftp.debian.org/debian/ trixie
 
 Package: librust-serde-derive-dev
 Architecture: any
