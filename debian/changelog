@@ -1,3 +1,42 @@
+rust-serde-derive (1.0.200-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde_derive 1.0.200 from crates.io using debcargo 2.6.1
+
+ -- James McCoy <jamessan@debian.org>  Wed, 01 May 2024 12:23:00 -0400
+
+rust-serde-derive (1.0.199-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde_derive 1.0.199 from crates.io using debcargo 2.6.1
+    (Closes: #1068879)
+
+ -- James McCoy <jamessan@debian.org>  Tue, 30 Apr 2024 10:02:01 -0400
+
+rust-serde-derive (1.0.195-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde_derive 1.0.195 from crates.io using debcargo 2.6.1
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 09 Jan 2024 22:07:58 +0000
+
+rust-serde-derive (1.0.192-1) unstable; urgency=medium
+
+  * Package serde_derive 1.0.192 from crates.io using debcargo 2.6.0
+
+  [ Blair Noctis ]
+  * Team upload.
+  * Package serde_derive 1.0.188 from crates.io using debcargo 2.6.0
+
+ -- Peter Michael Green <plugwash@debian.org>  Thu, 09 Nov 2023 05:13:14 +0000
+
+rust-serde-derive (1.0.171-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde_derive 1.0.171 from crates.io using debcargo 2.6.0
+
+ -- Peter Michael Green <plugwash@debian.org>  Sun, 16 Jul 2023 13:31:26 +0000
+
 rust-serde-derive (1.0.152-1+pexip24u4) pexip-bookworm; urgency=medium
 
   * New versioning scheme
