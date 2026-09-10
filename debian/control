@@ -1,41 +1,40 @@
 Source: rust-serde-derive
 Section: rust
-Priority: optional
-Build-Depends: debhelper (>= 12),
- dh-cargo (>= 25),
- cargo:native <!nocheck>,
- rustc:native (>= 1.56) <!nocheck>,
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.71) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-proc-macro2-1+proc-macro-dev (>= 1.0.74-~~) <!nocheck>,
- librust-quote-1+proc-macro-dev (>= 1.0.35-~~) <!nocheck>,
- librust-syn-2+clone-impls-dev (>= 2.0.46-~~) <!nocheck>,
- librust-syn-2+derive-dev (>= 2.0.46-~~) <!nocheck>,
- librust-syn-2+parsing-dev (>= 2.0.46-~~) <!nocheck>,
- librust-syn-2+printing-dev (>= 2.0.46-~~) <!nocheck>,
- librust-syn-2+proc-macro-dev (>= 2.0.46-~~) <!nocheck>
+ librust-proc-macro2-1+proc-macro-dev (>= 1.0.74) <!nocheck>,
+ librust-quote-1+proc-macro-dev (>= 1.0.35) <!nocheck>,
+ librust-syn-3+clone-impls-dev <!nocheck>,
+ librust-syn-3+derive-dev <!nocheck>,
+ librust-syn-3+parsing-dev <!nocheck>,
+ librust-syn-3+printing-dev <!nocheck>,
+ librust-syn-3+proc-macro-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Uploaders:
  nicoo <nicoo@debian.org>,
  Wolfgang Silbermayr <wolfgang@silbermayr.at>
-Standards-Version: 4.6.2
+Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/serde-derive]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/serde-derive
 Homepage: https://serde.rs
 X-Cargo-Crate: serde_derive
-Rules-Requires-Root: no
+X-Cargo-Crate-Version: 1.0.229
 
 Package: librust-serde-derive-dev
 Architecture: any
 Multi-Arch: same
 Depends:
  ${misc:Depends},
- librust-proc-macro2-1+proc-macro-dev (>= 1.0.74-~~),
- librust-quote-1+proc-macro-dev (>= 1.0.35-~~),
- librust-syn-2+clone-impls-dev (>= 2.0.46-~~),
- librust-syn-2+derive-dev (>= 2.0.46-~~),
- librust-syn-2+parsing-dev (>= 2.0.46-~~),
- librust-syn-2+printing-dev (>= 2.0.46-~~),
- librust-syn-2+proc-macro-dev (>= 2.0.46-~~)
+ librust-proc-macro2-1+proc-macro-dev (>= 1.0.74),
+ librust-quote-1+proc-macro-dev (>= 1.0.35),
+ librust-syn-3+clone-impls-dev,
+ librust-syn-3+derive-dev,
+ librust-syn-3+parsing-dev,
+ librust-syn-3+printing-dev,
+ librust-syn-3+proc-macro-dev
 Provides:
  librust-serde-derive+default-dev (= ${binary:Version}),
  librust-serde-derive+deserialize-in-place-dev (= ${binary:Version}),
@@ -45,8 +44,11 @@ Provides:
  librust-serde-derive-1.0-dev (= ${binary:Version}),
  librust-serde-derive-1.0+default-dev (= ${binary:Version}),
  librust-serde-derive-1.0+deserialize-in-place-dev (= ${binary:Version}),
- librust-serde-derive-1.0.200-dev (= ${binary:Version}),
- librust-serde-derive-1.0.200+default-dev (= ${binary:Version}),
- librust-serde-derive-1.0.200+deserialize-in-place-dev (= ${binary:Version})
+ librust-serde-derive-1.0.229-dev (= ${binary:Version}),
+ librust-serde-derive-1.0.229+default-dev (= ${binary:Version}),
+ librust-serde-derive-1.0.229+deserialize-in-place-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.71~),
+ librust-serde-dev (<< 1.0.229)
 Description: Macros 1.1 #[derive(Serialize, Deserialize)] - Rust source code
  Source code for Debianized Rust crate "serde_derive"
